@@ -1,0 +1,42 @@
+*{
+    background-color: rgb(186, 186, 186);
+    font-family: sans-serif;
+}
+div h1{
+    justify-content: center;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+}
+#container{
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+#numberOfDice{
+    width: 50px;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color: rgb(233, 233, 233);
+}
+#diceResults{
+    text-align: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+#rollDicebtn{
+    border-radius: 5px;
+    margin-left: 15px;
+    font-weight: bold;
+    background-color: rgb(163, 163, 163);
+    border: 2px double black;
+}
+#rollDicebtn:hover{
+    transition: .3s;
+    background-color: rgb(206, 204, 204);
+}
+#rollDicebtn:active{
+    background-color: white;
+    timeline-scope: .01s;
+}

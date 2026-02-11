@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Random Password Generator</title>
+</head>
+<body>
+    <h2>Random Password Generator</h2>
+    <div>
+        <div id="passChar">
+            <input type="checkbox" id="getnum">
+            <label class="descript" for="getnum">Select To Include Numbers</label><br>
+            <input type="checkbox" id="getupper">
+            <label class="descript" for="getupper">Select To Include Upper Character</label><br>
+            <input type="checkbox" id="getlower">
+            <label class="descript" for="getlower">Select To Include Lower Character</label><br>
+            <input type="checkbox" id="getsymbols">
+            <label class="descript" for="getsymbols">Select to Include Symbols</label><br>            
+        </div>
+        <button id="myGen" onclick="StartGenerating()">Generate</button>
+        <div id="genpass"></div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

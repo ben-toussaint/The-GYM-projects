@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Degree Converter</title>
+</head>
+<body>
+<form action="" class="myform">
+    <h2>Temperature Converter</h2>
+    <input type="number" value="0" id="textbox" max="100" min="-100" >
+    <br>
+    <input type="radio" id="toferinherts" name="unit">
+    <label for="toferinherts">Celisius → Ferinherts</label><br>
+    <input type="radio" id="tocelisius" name="unit">
+    <label for="tocelisius">Ferinherts → Celisius</label> <br>
+    <button id="submit" type="button" onclick="converter()">Submit</button>
+    <p id="results"></p>
+
+ </form> 
+    <script src="index.js"></script>
+</body>
+</html>

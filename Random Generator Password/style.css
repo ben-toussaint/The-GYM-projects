@@ -1,0 +1,29 @@
+body{
+    /* margin: 100px; */
+}
+body h2{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top:30px ;
+}
+.descript{
+    font-family: sans-serif;
+}
+#passChar{
+    margin-left: auto;
+    margin-right: auto;
+}
+#myGen{
+    border-radius: 5px;
+    background-color: rgb(121, 120, 120);
+    font-weight: bold;
+    margin-top: 10px;
+}
+#genpass{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
